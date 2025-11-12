@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #__next {
+height: 100%;
+}
+
+
+body {
+@apply bg-[#0f172a] text-slate-200 font-sans leading-relaxed;
+}
+
+
+/* Glass navbar */
+.nav-glass {
+backdrop-filter: blur(6px);
+background: rgba(15,23,42,0.55);
+}
+
+
+/* Accent link */
+a.accent {
+@apply text-brand-500 hover:text-brand-700;
+}
+
+
+.card {
+@apply bg-[#0b1220] p-6 rounded-2xl shadow-md;
+}
+
+
+/* Simple utility for containers */
+.container-custom {
+@apply max-w-5xl mx-auto px-6;
+}
